@@ -1,0 +1,14 @@
+body{ 
+    background-color: green;
+    color: white;
+}
+
+#firs-div{
+    background-color: pink;
+}
+
+
+.paragraph {
+    color: black;
+    font-size: 2rem;
+}
